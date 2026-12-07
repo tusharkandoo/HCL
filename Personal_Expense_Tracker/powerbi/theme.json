@@ -1,0 +1,39 @@
+{
+  "name": "Expense Tracker Light",
+  "dataColors": [
+    "#177E89",
+    "#4F86C6",
+    "#E0A83E",
+    "#7C6EA6",
+    "#5C9E7F",
+    "#D17B49",
+    "#6E8FA3",
+    "#C45656",
+    "#9A7B5B",
+    "#9CA3AF"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17324D",
+  "tableAccent": "#177E89",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Aptos",
+            "fontSize": 12,
+            "color": "#17324D"
+          }
+        ],
+        "background": [
+          {
+            "show": false,
+            "color": "#FFFFFF",
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+.venv/
+.venv_clean/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+Thumbs.db
+~$*
+powerbi/*.pbix
+presentation/_build/
+presentation/.build/
